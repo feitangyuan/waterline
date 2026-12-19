@@ -2,7 +2,9 @@
 
 **Zero-dependency 2.5D WebGL2 editorial water footer engine** — half-submerged display typography crossing seamlessly from clean white negative space into live, depth-mapped water worlds.
 
-![Waterline Showcase](./docs/showcase.jpg)
+**[Live Demo →](https://feitangyuan.github.io/waterline/)** · Press `1`–`5` to switch worlds · Move pointer for 2.5D parallax & ripples · Drop any photo to animate it
+
+![Waterline Live Demo](./docs/demo.gif)
 
 ## Highlights
 
@@ -13,6 +15,8 @@
 - **Bring Your Own Artwork (`+ PHOTO` / Drag & Drop)** — Drop any illustration or photo onto the canvas; Waterline synthesizes a real-time optical depth map in the browser automatically.
 
 ## 5 Built-in Explorations
+
+![All 5 Waterline Presets](./docs/showcase.jpg)
 
 | # | Preset | Water World & Optics | Typography Treatment |
 |---|---|---|---|
