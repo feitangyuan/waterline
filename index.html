@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Waterline — 2.5D WebGL2 Editorial Water Footer Engine</title>
+    <meta
+      name="description"
+      content="Zero-dependency 2.5D WebGL2 editorial water footer engine with half-submerged refracted typography, depth-mapped parallax, and live water optics."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..500;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,700..900&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-view="poster" data-template="mizuki">
+    <main class="stage">
+      <article class="poster-shell" id="poster-shell">
+        <div class="poster-canvas-wrap">
+          <canvas id="poster-canvas" class="poster-canvas" aria-hidden="true"></canvas>
+
+          <!-- Clean White-Top Editorial Footer Overlay (dynamically themed per exploration) -->
+          <header class="chrome-footer" id="editorial-chrome">
+            <div class="ef-left">
+              <p class="ef-statement"><em id="ef-statement">Quiet tools shaped like clear water and morning light.</em></p>
+              <span class="ef-copy" id="ef-copy">© 2026 Mizuki Studio</span>
+            </div>
+            <nav class="ef-nav" aria-label="Footer navigation">
+              <div class="ef-col">
+                <h3 id="ef-col1-title">Studio</h3>
+                <a href="#col1-1" id="ef-col1-a0">Practice</a>
+                <a href="#col1-2" id="ef-col1-a1">Journal</a>
+                <a href="#col1-3" id="ef-col1-a2">hello@mizuki.jp</a>
+              </div>
+              <div class="ef-col">
+                <h3 id="ef-col2-title">Connect</h3>
+                <a href="#col2-1" id="ef-col2-a0">Works</a>
+                <a href="#col2-2" id="ef-col2-a1">Colophon</a>
+                <a href="#col2-3" id="ef-col2-a2">Instagram</a>
+              </div>
+            </nav>
+          </header>
+        </div>
+      </article>
+    </main>
+
+    <!-- Crisp Architectural Swiss Index Bar -->
+    <nav class="index-bar" id="index-bar" aria-label="Water footer explorations and controls">
+      <div class="index-tabs" role="radiogroup" aria-label="Water footer explorations">
+        <button type="button" class="idx-btn is-active" data-template="mizuki" role="radio" aria-checked="true">
+          <span class="idx-num">01</span>
+          <span class="idx-name">MIZUKI</span>
+        </button>
+        <button type="button" class="idx-btn" data-template="tidal" role="radio" aria-checked="false">
+          <span class="idx-num">02</span>
+          <span class="idx-name">TIDAL</span>
+        </button>
+        <button type="button" class="idx-btn" data-template="solis" role="radio" aria-checked="false">
+          <span class="idx-num">03</span>
+          <span class="idx-name">SOLIS</span>
+        </button>
+        <button type="button" class="idx-btn" data-template="kaiyo" role="radio" aria-checked="false">
+          <span class="idx-num">04</span>
+          <span class="idx-name">KAIYO</span>
+        </button>
+        <button type="button" class="idx-btn" data-template="prism" role="radio" aria-checked="false">
+          <span class="idx-num">05</span>
+          <span class="idx-name">PRISM</span>
+        </button>
+      </div>
+
+      <div class="index-tools">
+        <label class="tool-field">
+          <span class="tool-k">TEXT</span>
+          <input
+            id="wordmark-input"
+            type="text"
+            value="Mizuki"
+            maxlength="16"
+            spellcheck="false"
+            autocomplete="off"
+          />
+        </label>
+
+        <label class="tool-btn" title="Drop or upload any custom white-top water artwork">
+          <span>+ PHOTO</span>
+          <input id="photo-upload" type="file" accept="image/*" hidden />
+        </label>
+
+        <button type="button" class="tool-btn" id="view-toggle" title="Toggle 3:4 poster and full-bleed viewport">
+          FULL
+        </button>
+
+        <button type="button" class="tool-btn" id="clean-toggle" title="Hide index bar (press H)">
+          CLEAN
+        </button>
+      </div>
+    </nav>
+
+    <button type="button" class="restore-bar-btn" id="restore-bar-btn" hidden>
+      INDEX (H)
+    </button>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

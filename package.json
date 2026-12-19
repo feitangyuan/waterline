@@ -1,0 +1,35 @@
+{
+  "name": "waterline",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Zero-dependency 2.5D WebGL2 editorial water footer engine with half-submerged refracted typography and depth-mapped optics.",
+  "type": "module",
+  "license": "MIT",
+  "author": "feitangyuan",
+  "homepage": "https://github.com/feitangyuan/waterline",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/feitangyuan/waterline.git"
+  },
+  "keywords": [
+    "webgl2",
+    "shaders",
+    "water",
+    "caustics",
+    "parallax",
+    "typography",
+    "footer",
+    "creative-coding",
+    "typescript"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "vite": "^6.2.0"
+  }
+}
